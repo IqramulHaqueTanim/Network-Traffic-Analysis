@@ -102,4 +102,3 @@ Because Protocol Hierarchy flagged `SAMR` (200 packets) and `Active Directory Re
 2. **Reset Credentials:** Force a password reset and revoke active Kerberos tickets and sessions for domain user `gmcdowell`, assuming credentials and local browser data were exfiltrated in the `4.45 MB` upload.
 3. **Block IOCs at the Domain Level:** Block all malicious staging and C2 domains listed in Section 5 on DNS filters and web proxies, and block direct outbound traffic to `86[.]106[.]87[.]134`.
 4. **Investigate Endpoint and AD Artifacts:** Inspect `DESKTOP-6T17ZFM` for unauthorized Node.js installations, RunMRU registry entries (`winrun2915[.]com`), and persistence mechanisms. Review Domain Controller (`10.9.11.2`) logs for any follow-up authentication anomalies stemming from the `SAMR` and `DRSUAPI` reconnaissance.
-```[cite: 10, 11, 12, 13, 14, 15, 16]
